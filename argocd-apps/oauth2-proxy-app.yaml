@@ -85,8 +85,6 @@ spec:
           publishNotReadyAddresses: true
 
         # 🎯 锁定在 free-arm-vm (新加坡)，实现本地双副本高可用，彻底消除 50% 跨洲轮询超时
-        nodeSelector:
-          kubernetes.io/hostname: "free-arm-vm"
 
         route:
           enabled: true
