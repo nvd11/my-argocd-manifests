@@ -23,13 +23,13 @@ spec:
           - name: OAUTH2_PROXY_PROVIDER
             value: "oidc"
           - name: OAUTH2_PROXY_OIDC_ISSUER_URL
-            value: "https://sodaxw.logto.app/oidc"
+            value: "https://1yl77n.logto.app/oidc"
           - name: OAUTH2_PROXY_SCOPE
             value: "openid profile email"
           - name: OAUTH2_PROXY_CLIENT_ID
-            value: "inck8s2812o0gzfgzqvug"
+            value: "lqsfo3nyenbczad99m4c2"
           - name: OAUTH2_PROXY_CLIENT_SECRET
-            value: "ro4AzXu7jIm7H058Rd61aqmi84SwdUv3"
+            value: "OKeQMvT7WyLhIWRUjeJYbbioUgIlBU22"
           - name: OAUTH2_PROXY_COOKIE_SECRET
             value: "nX6uf-XZMMELlmqXx7rV-LULdaMJTp9iXXBmNCSbmic="
           - name: OAUTH2_PROXY_HTTP_ADDRESS
