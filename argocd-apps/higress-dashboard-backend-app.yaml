@@ -21,7 +21,7 @@ spec:
 
         image:
           repository: ghcr.io/nvd11/my-higress-dashboard-backend
-          digest: sha256:7c13e7558d2e48f84305c5574fb0ba7800826e711bba22ab95a050e6ef212136
+          digest: sha256:9ca42e0cb6711dd24fb889b18d64fb2c4ecfed68096bf521c33c82ac5d79ce4b
           pullPolicy: IfNotPresent
 
         envFrom:
